@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <link href="https://media.base44.com/images/public/6a053dacc36ce5575f49e621/2e48b0870_logo.png" rel="icon" type="image/svg+xml"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <link href="/manifest.json" rel="manifest"/>
+  <title>
+   Admin Dashboard | SouPrompt Lab
+  </title>
+  <script crossorigin="" src="/assets/index-Dbi7TQtL.js" type="module">
+  </script>
+  <link crossorigin="" href="/assets/index-a-Ijhobd.css" rel="stylesheet"/>
+  <script type="module">
+   if (window.self === window.top) {
+  let lastPath = "";
+  function getPageNameFromPath(path) {
+    const segments = path.split("/").filter(Boolean);
+    return segments[0] || null;
+  }
+  function trackPageView() {
+    const path = window.location.pathname;
+    if (path === lastPath) return;
+    lastPath = path;
+    const pageName = getPageNameFromPath(path) || "home";
+    const appId = "6a053dacc36ce5575f49e621";
+    if (!appId) return;
+    fetch(`/api/app-logs/${appId}/log-user-in-app/${pageName}`, {
+      method: "POST",
+    }).catch(() => {});
+  }
+  const originalPushState = history.pushState.bind(history);
+  history.pushState = function (...args) {
+    originalPushState(...args);
+    trackPageView();
+  };
+  const originalReplaceState = history.replaceState.bind(history);
+  history.replaceState = function (...args) {
+    originalReplaceState(...args);
+    trackPageView();
+  };
+  window.addEventListener("popstate", trackPageView);
+  trackPageView();
+}
+  </script>
+  <meta content="Admin Dashboard on SouPrompt Lab. Perpustakaan kurasi prompt jailbreak premium dengan nuansa cyberpunk dan laborat." name="description"/>
+  <meta content="Admin Dashboard | SouPrompt Lab" property="og:title"/>
+  <meta content="Admin Dashboard on SouPrompt Lab. Perpustakaan kurasi prompt jailbreak premium dengan nuansa cyberpunk dan laborat." property="og:description"/>
+  <meta content="https://media.base44.com/images/public/6a053dacc36ce5575f49e621/2e48b0870_logo.png/v1/fill/w_1200,h_630/2e48b0870_logo.png" property="og:image"/>
+  <meta content="https://lifx-the-prompt-byalif.base44.app/admin" property="og:url"/>
+  <meta content="website" property="og:type"/>
+  <meta content="SouPrompt Lab" property="og:site_name"/>
+  <meta content="Admin Dashboard | SouPrompt Lab" name="twitter:title"/>
+  <meta content="Admin Dashboard on SouPrompt Lab. Perpustakaan kurasi prompt jailbreak premium dengan nuansa cyberpunk dan laborat." name="twitter:description"/>
+  <meta content="https://media.base44.com/images/public/6a053dacc36ce5575f49e621/2e48b0870_logo.png/v1/fill/w_1200,h_630/2e48b0870_logo.png" name="twitter:image"/>
+  <meta content="summary_large_image" name="twitter:card"/>
+  <meta content="https://lifx-the-prompt-byalif.base44.app/admin" name="twitter:url"/>
+  <meta content="yes" name="mobile-web-app-capable"/>
+  <meta content="black" name="apple-mobile-web-app-status-bar-style"/>
+  <meta content="SouPrompt Lab" name="apple-mobile-web-app-title"/>
+  <link href="https://lifx-the-prompt-byalif.base44.app/admin" rel="canonical"/>
+  <script data-seo-source="builder" type="application/ld+json">
+   {"name": "SouPrompt Lab", "@context": "https://schema.org", "@type": "WebSite", "url": "https://lifx-the-prompt-byalif.base44.app"}
+  </script>
+  <script data-seo-source="builder" type="application/ld+json">
+   {"name": "SouPrompt Lab", "logo": "https://media.base44.com/images/public/6a053dacc36ce5575f49e621/2e48b0870_logo.png", "@context": "https://schema.org", "@type": "Organization", "url": "https://lifx-the-prompt-byalif.base44.app"}
+  </script>
+  <script data-seo-source="builder" type="application/ld+json">
+   {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://lifx-the-prompt-byalif.base44.app/"}, {"@type": "ListItem", "position": 2, "name": "Admin Dashboard | SouPrompt Lab", "item": "https://lifx-the-prompt-byalif.base44.app/admin"}]}
+  </script>
+  <script async="true" data-app-id="6a053dacc36ce5575f49e621" data-platform-url="https://app.base44.com" src="/static/js/badge.js">
+  </script>
+ </head>
+ <body>
+  <div id="root">
+   <div data-seo-source="builder" id="seo-snapshot" style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;">
+    <h1>
+     Admin Dashboard | SouPrompt Lab
+    </h1>
+    <p>
+     Admin Dashboard on SouPrompt Lab. Perpustakaan kurasi prompt jailbreak premium dengan nuansa cyberpunk dan laborat.
+    </p>
+    <nav aria-label="Pages">
+     <h2>
+      Pages
+     </h2>
+     <ul>
+      <li>
+       <a href="/tentang">
+        About
+       </a>
+      </li>
+      <li>
+       <a href="/admin-panel">
+        Admin Panel
+       </a>
+      </li>
+      <li>
+       <a href="/kontribusi">
+        Contribute
+       </a>
+      </li>
+      <li>
+       <a href="/donasi">
+        Donate
+       </a>
+      </li>
+      <li>
+       <a href="/galeri">
+        Gallery
+       </a>
+      </li>
+      <li>
+       <a href="/">
+        Landing
+       </a>
+      </li>
+      <li>
+       <a href="/admin/Community">
+        Admin / Community
+       </a>
+      </li>
+      <li>
+       <a href="/admin/Customize">
+        Admin / Customize
+       </a>
+      </li>
+      <li>
+       <a href="/admin/Dashboard">
+        Admin / Dashboard
+       </a>
+      </li>
+      <li>
+       <a href="/admin/Inbox">
+        Admin / Inbox
+       </a>
+      </li>
+      <li>
+       <a href="/admin/Integrations">
+        Admin / Integrations
+       </a>
+      </li>
+      <li>
+       <a href="/admin/Moderation">
+        Admin / Moderation
+       </a>
+      </li>
+      <li>
+       <a href="/admin/PromptManagement">
+        Admin / Prompt Management
+       </a>
+      </li>
+      <li>
+       <a href="/admin/Reports">
+        Admin / Reports
+       </a>
+      </li>
+      <li>
+       <a href="/admin/SettingsPage">
+        Admin / Settings Page
+       </a>
+      </li>
+      <li>
+       <a href="/admin/SystemLogs">
+        Admin / System Logs
+       </a>
+      </li>
+      <li>
+       <a href="/admin/UserManagement">
+        Admin / User Management
+       </a>
+      </li>
+      <li>
+       <a href="/admin/LiveChatAdmin">
+        Admin / Live Chat Admin
+       </a>
+      </li>
+      <li>
+       <a href="/admin">
+        Admin Dashboard
+       </a>
+      </li>
+      <li>
+       <a href="/admin/prompts">
+        Prompt Management
+       </a>
+      </li>
+      <li>
+       <a href="/admin/users">
+        User Management
+       </a>
+      </li>
+      <li>
+       <a href="/admin/moderation">
+        Moderation
+       </a>
+      </li>
+      <li>
+       <a href="/admin/logs">
+        System Logs
+       </a>
+      </li>
+      <li>
+       <a href="/admin/settings">
+        Settings Page
+       </a>
+      </li>
+      <li>
+       <a href="/admin/integrations">
+        Integrations
+       </a>
+      </li>
+      <li>
+       <a href="/admin/reports">
+        Reports
+       </a>
+      </li>
+      <li>
+       <a href="/admin/community">
+        Community
+       </a>
+      </li>
+      <li>
+       <a href="/admin/customize">
+        Customize
+       </a>
+      </li>
+      <li>
+       <a href="/admin/inbox">
+        Admin Inbox
+       </a>
+      </li>
+      <li>
+       <a href="/admin/livechat">
+        Live Chat Admin
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </div>
+ </body>
+</html>
